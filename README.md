@@ -2,7 +2,7 @@
 
 <img src="./apps/ui-tars/resources/icon.png" width="128" height="128" alt="Orbit Beta Logo" />
 
-# 🪐 ORBIT BETA
+# ORBIT BETA
 ### *Sovereign Autonomous Desktop GUI & Specialist AI Agent*
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-lightgrey.svg?style=for-the-badge&logo=windows)](https://github.com/Aaryanshukla11/ORBIT---APP)
