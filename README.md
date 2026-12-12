@@ -1,298 +1,241 @@
-# Orbit Beta
+<div align="center">
 
-> **Sovereign Autonomous Desktop GUI Agent**  
-> Developed and maintained by [Aaryan Shukla](https://github.com/Aaryanshukla11)
-> 
-> Orbit Beta is a private, zero-telemetry desktop application that allows you to control your computer and browser using natural language with complete local sovereignty and privacy.
+<img src="./apps/ui-tars/resources/icon.png" width="128" height="128" alt="Orbit Beta Logo" />
 
----
+# 🪐 ORBIT BETA
+### *Sovereign Autonomous Desktop GUI & Specialist AI Agent*
 
-<picture>
-  <img alt="Orbit Beta Banner" src="./images/tars.png">
-</picture>
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-lightgrey.svg?style=for-the-badge&logo=windows)](https://github.com/Aaryanshukla11/ORBIT---APP)
+[![Privacy First](https://img.shields.io/badge/Telemetry-0%25%20(Completely%20Disabled)-success.svg?style=for-the-badge)](https://github.com/Aaryanshukla11/ORBIT---APP)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6.svg?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+[![Electron](https://img.shields.io/badge/Electron-34.x-47848F.svg?style=for-the-badge&logo=electron)](https://www.electronjs.org/)
 
-<br/>
-
-## Introduction
-
-English | [简体中文](./README.zh-CN.md)
-
-[![](https://trendshift.io/api/badge/repositories/13584)](https://trendshift.io/repositories/13584)
-
-<b>TARS<sup>\*</sup></b> is a Multimodal AI Agent stack, currently shipping two projects: [Agent TARS](#agent-tars) and [UI-TARS-desktop](#UI-TARs-desktop):
-
-<table>
-  <thead>
-    <tr>
-      <th width="50%" align="center"><a href="#agent-tars">Agent TARS</a></th>
-      <th width="50%" align="center"><a href="#UI-TARs-desktop">UI-TARS-desktop</a></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">
-        <video src="https://github.com/user-attachments/assets/c9489936-afdc-4d12-adda-d4b90d2a869d" width="50%"></video>
-      </td>
-      <td align="center">
-        <video src="https://github.com/user-attachments/assets/e0914ce9-ad33-494b-bdec-0c25c1b01a27" width="50%"></video>
-      </td>
-    </tr>
-    <tr>
-      <td align="left">
-        <b>Agent TARS</b> is a general multimodal AI Agent stack, it brings the power of GUI Agent and Vision into your terminal, computer, browser and product.
-        <br>
-        <br>
-        It primarily ships with a <a href="https://agent-tars.com/guide/basic/cli.html" target="_blank">CLI</a> and <a href="https://agent-tars.com/guide/basic/web-ui.html" target="_blank">Web UI</a> for usage.
-        It aims to provide a workflow that is closer to human-like task completion through cutting-edge multimodal LLMs and seamless integration with various real-world <a href="https://agent-tars.com/guide/basic/mcp.html" target="_blank">MCP</a> tools.
-      </td>
-      <td align="left">
-        <b>Orbit Beta</b> is a desktop application that provides a native GUI Agent for autonomous local execution.
-        <br>
-        <br>
-        It ships with local and remote computer as well as browser operators, hardened for privacy and security.
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-## Table of Contents
-
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [News](#news)
-- [Agent TARS](#agent-tars)
-  - [Showcase](#showcase)
-  - [Core Features](#core-features)
-  - [Quick Start](#quick-start)
-  - [Documentation](#documentation)
-- [Orbit Beta](#orbit-beta)
-  - [Showcase](#showcase-1)
-  - [Features](#features)
-  - [Quick Start](#quick-start-1)
-- [Contributing](#contributing)
-- [License](#license)
-- [Citation](#citation)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-## News
-
-- **\[2025-11-05\]** 🎉 We're excited to announce the release of [Agent TARS CLI v0.3.0](https://github.com/Aaryanshukla11)! This version brings streaming support for multiple tools (shell commands, multi-file structured display), runtime settings with timing statistics for tool calls and deep thinking, Event Stream Viewer for data flow tracking and debugging.
-- **\[2025-06-25\]** We released an Agent TARS Beta and Agent TARS CLI - a multimodal AI agent that aims to explore a work form that is closer to human-like task completion through rich multimodal capabilities (such as GUI Agent, Vision) and seamless integration with various real-world tools.
-- **\[2025-06-12\]** - 🎁 Orbit Beta update introducing powerful Remote and Local Computer Operators.
-- **\[2025-04-17\]** - 🎉 Orbit Beta application release, featuring a redesigned sovereign Agent UI.
-- **\[2025-02-20\]** - 📦 Introduced GUI SDK, a powerful cross-platform toolkit for building GUI automation agents.
-
-<br>
-
-## Agent TARS
-
-<p>
-    <a href="https://npmjs.com/package/@agent-tars/cli?activeTab=readme"><img src="https://img.shields.io/npm/v/@agent-tars/cli?style=for-the-badge&colorA=1a1a2e&colorB=3B82F6&logo=npm&logoColor=white" alt="npm version" /></a>
-    <a href="https://npmcharts.com/compare/@agent-tars/cli?minimal=true"><img src="https://img.shields.io/npm/dm/@agent-tars/cli.svg?style=for-the-badge&colorA=1a1a2e&colorB=0EA5E9&logo=npm&logoColor=white" alt="downloads" /></a>
-    <a href="https://nodejs.org/en/about/previous-releases"><img src="https://img.shields.io/node/v/@agent-tars/cli.svg?style=for-the-badge&colorA=1a1a2e&colorB=06B6D4&logo=node.js&logoColor=white" alt="node version"></a>
-    <a href="https://discord.gg/HnKcSBgTVx"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Community" /></a>
-    <a href="https://twitter.com/agent_tars"><img src="https://img.shields.io/badge/Twitter-Follow%20%40agent__tars-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Official Twitter" /></a>
-    <a href="https://applink.larkoffice.com/client/chat/chatter/add_by_link?link_token=deen76f4-ea3c-4964-93a3-78f126f39651"><img src="https://img.shields.io/badge/飞书群-加入交流群-00D4AA?style=for-the-badge&logo=lark&logoColor=white" alt="飞书交流群" /></a>
-    <a href="https://deepwiki.com/bytedance/UI-TARS-desktop"><img src="https://img.shields.io/badge/DeepWiki-Ask%20AI-8B5CF6?style=for-the-badge&logo=gitbook&logoColor=white" alt="Ask DeepWiki" /></a>
-</p>
-
-<b>Agent TARS</b> is a general multimodal AI Agent stack, it brings the power of GUI Agent and Vision into your terminal, computer, browser and product. <br> <br>
-It primarily ships with a <a href="https://agent-tars.com/guide/basic/cli.html" target="_blank">CLI</a> and <a href="https://agent-tars.com/guide/basic/web-ui.html" target="_blank">Web UI</a> for usage.
-It aims to provide a workflow that is closer to human-like task completion through cutting-edge multimodal LLMs and seamless integration with various real-world <a href="https://agent-tars.com/guide/basic/mcp.html" target="_blank">MCP</a> tools.
-
-### Showcase
-
-```
-Please help me book the earliest flight from San Jose to New York on September 1st and the last return flight on September 6th on Priceline
-```
-
-https://github.com/user-attachments/assets/772b0eef-aef7-4ab9-8cb0-9611820539d8
-
-<br>
-
-<table>
-  <thead>
-    <tr>
-      <th width="50%" align="center">Booking Hotel</th>
-      <th width="50%" align="center">Generate Chart with extra MCP Servers</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">
-        <video src="https://github.com/user-attachments/assets/c9489936-afdc-4d12-adda-d4b90d2a869d" width="50%"></video>
-      </td>
-      <td align="center">
-        <video src="https://github.com/user-attachments/assets/a9fd72d0-01bb-4233-aa27-ca95194bbce9" width="50%"></video>
-      </td>
-    </tr>
-    <tr>
-      <td align="left">
-        <b>Instruction:</b> <i>I am in Los Angeles from September 1st to September 6th, with a budget of $5,000. Please help me book a Ritz-Carlton hotel closest to the airport on booking.com and compile a transportation guide for me</i>
-      </td>
-      <td align="left">
-        <b>Instruction:</b> <i>Draw me a chart of Hangzhou's weather for one month</i>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-For more use cases, please visit [Orbit Beta on GitHub](https://github.com/Aaryanshukla11).
-
-### Core Features
-
-- 🖱️ **One-Click Out-of-the-box CLI** - Supports both **headful** [Web UI](https://agent-tars.com/guide/basic/web-ui.html) and **headless** [server](https://agent-tars.com/guide/advanced/server.html) [execution](https://agent-tars.com/guide/basic/cli.html).
-- 🌐 **Hybrid Browser Agent** - Control browsers using [GUI Agent](https://agent-tars.com/guide/basic/browser.html#visual-grounding), [DOM](https://agent-tars.com/guide/basic/browser.html#dom), or a hybrid strategy.
-- 🔄 **Event Stream** - Protocol-driven Event Stream drives [Context Engineering](https://agent-tars.com/beta#context-engineering) and [Agent UI](https://agent-tars.com/blog/2025-06-25-introducing-agent-tars-beta.html#easy-to-build-applications).
-- 🧰 **MCP Integration** - The kernel is built on MCP and also supports mounting [MCP Servers](https://agent-tars.com/guide/basic/mcp.html) to connect to real-world tools.
-
-### Quick Start
-
-<img alt="Agent TARS CLI" src="https://agent-tars.com/agent-tars-cli.png">
-
-```bash
-# Launch with `npx`.
-npx @agent-tars/cli@latest
-
-# Install globally, required Node.js >= 22
-npm install @agent-tars/cli@latest -g
-
-# Run with your preferred model provider
-agent-tars --provider volcengine --model doubao-1-5-thinking-vision-pro-250428 --apiKey your-api-key
-agent-tars --provider anthropic --model claude-3-7-sonnet-latest --apiKey your-api-key
-```
-
-Visit the comprehensive [Quick Start](https://agent-tars.com/guide/get-started/quick-start.html) guide for detailed setup instructions.
-
-### Documentation
-
-> 🌟 **Explore Agent TARS Universe** 🌟
-
-<table>
-  <thead>
-    <tr>
-      <th width="20%" align="center">Category</th>
-      <th width="30%" align="center">Resource Link</th>
-      <th width="50%" align="left">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">🏠 <strong>Central Hub</strong></td>
-      <td align="center">
-        <a href="https://agent-tars.com">
-          <img src="https://img.shields.io/badge/Visit-Website-4F46E5?style=for-the-badge&logo=globe&logoColor=white" alt="Website" />
-        </a>
-      </td>
-      <td align="left">Your gateway to Agent TARS ecosystem</td>
-    </tr>
-      <tr>
-      <td align="center">📚 <strong>Quick Start</strong></td>
-      <td align="center">
-        <a href="https://agent-tars.com/guide/get-started/quick-start.html">
-          <img src="https://img.shields.io/badge/Get-Started-06B6D4?style=for-the-badge&logo=rocket&logoColor=white" alt="Quick Start" />
-        </a>
-      </td>
-      <td align="left">Zero to hero in 5 minutes</td>
-    </tr>
-    <tr>
-      <td align="center">🚀 <strong>What's New</strong></td>
-      <td align="center">
-        <a href="https://agent-tars.com/beta">
-          <img src="https://img.shields.io/badge/Read-Blog-F59E0B?style=for-the-badge&logo=rss&logoColor=white" alt="Blog" />
-        </a>
-      </td>
-      <td align="left">Discover cutting-edge features & vision</td>
-    </tr>
-    <tr>
-      <td align="center">🛠️ <strong>Developer Zone</strong></td>
-      <td align="center">
-        <a href="https://agent-tars.com/guide/get-started/introduction.html">
-          <img src="https://img.shields.io/badge/View-Docs-10B981?style=for-the-badge&logo=gitbook&logoColor=white" alt="Docs" />
-        </a>
-      </td>
-      <td align="left">Master every command & features</td>
-    </tr>
-    <tr>
-      <td align="center">🎯 <strong>Showcase</strong></td>
-      <td align="center">
-        <a href="https://github.com/Aaryanshukla11">
-          <img src="https://img.shields.io/badge/View-Examples-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Examples" />
-        </a>
-      </td>
-      <td align="left">View use cases and features</td>
-    </tr>
-    <tr>
-      <td align="center">🔧 <strong>Reference</strong></td>
-      <td align="center">
-        <a href="https://github.com/Aaryanshukla11">
-          <img src="https://img.shields.io/badge/API-Reference-EF4444?style=for-the-badge&logo=book&logoColor=white" alt="API" />
-        </a>
-      </td>
-      <td align="left">Complete technical reference</td>
-    </tr>
-  </tbody>
-</table>
+**Developed & Maintained by [Aryan kumar](https://github.com/Aaryanshukla11)**
 
 <br/>
-<br/>
-<br/>
-
-## Orbit Beta
 
 <p align="center">
-  <img alt="Orbit Beta" width="260" src="./apps/UI-TARs/resources/icon.png">
+  <b>Orbit Beta</b> is a next-generation sovereign desktop agent that controls your computer, automates real-world software, and executes complex data workflows using a <b>4-Tier Hybrid Execution Architecture</b>: blending deterministic local macros, Windows UI Automation (UIA), native Excel COM/SafeArray automation, and Multimodal Vision-Language Models (VLM).
 </p>
 
-Orbit Beta is a sovereign, secure native GUI agent for your local computer, built by [Aaryan Shukla](https://github.com/Aaryanshukla11).
-
-<div align="center">
-<p>
-🖥️ Sovereign Desktop Application &nbsp&nbsp
-| &nbsp&nbsp 🚀 <a href="https://github.com/Aaryanshukla11">GitHub Repository</a> &nbsp&nbsp
-</p>
+[Key Features](#-key-features) •
+[Architecture](#-hybrid-architecture) •
+[Setup & Installation](#-complete-setup-guide) •
+[Environment Configuration](#-environment--model-configuration) •
+[Running & Building](#-running--building) •
+[Troubleshooting](#-troubleshooting)
 
 </div>
 
-### Showcase
+---
 
-|                                                          Instruction                                                           |                                                Local Operator                                                |                                               Remote Operator                                                |
-| :----------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------: |
-| Please help me open the autosave feature of VS Code and delay AutoSave operations for 500 milliseconds in the VS Code setting. | <video src="https://github.com/user-attachments/assets/e0914ce9-ad33-494b-bdec-0c25c1b01a27" height="300" /> | <video src="https://github.com/user-attachments/assets/01e49b69-7070-46c8-b3e3-2aaaaec71800" height="300" /> |
-|                    Could you help me check the latest open issue of the Orbit Beta project on GitHub?                         | <video src="https://github.com/user-attachments/assets/3d159f54-d24a-4268-96c0-e149607e9199" height="300" /> | <video src="https://github.com/user-attachments/assets/072fb72d-7394-4bfa-95f5-4736e29f7e58" height="300" /> |
+## 🌟 Key Features
 
-### Features
+### ⚡ 4-Tier Execution Router (`runAgent`)
+- **Tier 0 — Fast-Path Macros (`OrbitMacroEngine`):** Instant deterministic execution for common tasks (Notepad write, Calculator math, browser search/URL open, blank Excel launch) via `FastInputServer` with **0 VLM tokens**.
+- **Domain Specialists (`Excel` & `Browser`):**
+  - **Excel Specialist:** Generates and modifies workbooks via `AiExcelPlanner` / `UniversalDatasetPlanner`, 2D SafeArray COM matrix injection, and `ExcelMcpBridge` (`excelcli.exe`), with independent `MathOracle` verification and `TransactionalWorkspace` shadow backups.
+  - **Browser Specialist:** Connects via CDP / Playwright (`PlaywrightBrowserBridge`) to installed Chrome or Edge for fast DOM-aware browsing.
+- **Tier 1 — Native Windows UIA (`Tier1Interceptor` + `CheckpointVerifier`):** Resolves atomic actions (`click`, `double_click`, `set_text`, `focus_window`) directly against the Windows UI Automation tree in ~200ms and verifies postconditions without screenshots.
+- **Tier 2 — Multimodal VLM Loop (`GUIAgent`):** Falls back to screenshot-grounded VLM reasoning with `[0, 1000]` coordinate grid overlays, DPI-aware coordinate resolution, SoM visual markers, continuous experience memory (`OrbitExperienceEngine`), and automatic stagnation loop breaking.
 
-- 🤖 Natural language control powered by Vision-Language Model
-- 🖥️ Screenshot and visual recognition support
-- 🎯 Precise mouse and keyboard control
-- 💻 Cross-platform support (Windows/MacOS/Browser)
-- 🔄 Real-time feedback and status display
-- 🔐 Private and secure - fully local processing
+### 🌐 Cross-Device Loopback & Web Bridge
+- Built-in authenticated HTTP + SSE bridge server (`127.0.0.1:5182`, fallback `5183+`) with 32-byte session tokens and `Origin`/`Host` validation, paired with a browser `webBridge` polyfill for controlling or inspecting Orbit from a web browser.
 
-### Quick Start
+### 🔒 Zero-Telemetry Local Sovereignty
+- All telemetry beacons and automatic remote updates are disabled.
+- Settings (`orbit.setting.json`), learned skills (`orbit_experience/experience_store.json`), and run evidence (`runs/T0-*`) remain strictly on your local machine.
 
-See [Quick Start](./docs/quick-start.md)
+---
 
-## Contributing
+## 🏛️ Hybrid Architecture
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md).
-
-## License
-
-This project is licensed under the Apache License 2.0.
-
-## Citation
-
-If you find our paper and code useful in your research, please consider giving a star :star: and citation :pencil:
-
-```BibTeX
-@article{qin2025ui,
-  title={UI-TARS: Pioneering Automated GUI Interaction with Native Agents},
-  author={Qin, Yujia and Ye, Yining and Fang, Junjie and Wang, Haoming and Liang, Shihao and Tian, Shizuo and Zhang, Junda and Li, Jiahao and Li, Yunxin and Huang, Shijue and others},
-  journal={arXiv preprint arXiv:2501.12326},
-  year={2025}
-}
+```text
+                              ┌──────────────────────────────────┐
+                              │     User Natural Language Prompt │
+                              └─────────────────┬────────────────┘
+                                                │
+                                 [ 4-Tier Task Router (runAgent) ]
+                                                │
+         ┌──────────────────────┬───────────────┴───────────────┬──────────────────────┐
+         ▼                      ▼                               ▼                      ▼
+┌─────────────────┐   ┌───────────────────┐          ┌───────────────────┐   ┌───────────────────┐
+│ Tier 0: Macros  │   │ Domain Specialists│          │ Tier 1: Native UIA│   │ Tier 2: VLM Loop  │
+│ (FastInput)     │   │ (Excel COM / CDP) │          │ (UIA + Checkpt)   │   │ (GUIAgent + Grid) │
+└────────┬────────┘   └─────────┬─────────┘          └─────────┬─────────┘   └─────────┬─────────┘
+         │                      │                              │                       │
+         └──────────────────────┴───────────────┬──────────────┴───────────────────────┘
+                                                ▼
+                         ┌──────────────────────────────────────────────┐
+                         │ FastInputServer.exe / NutJS / Browser / COM  │
+                         └──────────────────────────────────────────────┘
 ```
+
+---
+
+## 🛠️ Complete Setup Guide
+
+### 1. Prerequisites
+
+| Requirement | Version / Details | Required For |
+| :--- | :--- | :--- |
+| **Node.js** | `>= 20.x` (tested on `v22.18.0`) | All builds and runtime |
+| **pnpm** | `9.10.0` (`npm install -g pnpm@9.10.0` or `corepack enable`) | Workspace package management |
+| **Operating System** | **Windows 10/11** (full features) or macOS | Desktop & native operators |
+| **Microsoft Excel** | Excel 2016+ Desktop (Windows) | Excel Specialist COM automation |
+| **Chrome or Edge** | Latest stable browser | Browser Operator / CDP Specialist |
+| **.NET Framework 4.x** | Built into Windows 10/11 | Optional: recompiling `FastInputServer.cs` |
+
+> **Windows Tip:** Avoid spaces or OneDrive cloud-sync locks if possible when cloning, or pause OneDrive syncing during `pnpm install` for much faster dependency extraction.
+
+---
+
+### 2. Clone & Install Dependencies
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Aaryanshukla11/ORBIT---APP.git
+   cd ORBIT---APP
+   ```
+
+2. **Install all workspace dependencies:**
+   ```bash
+   pnpm install
+   ```
+
+3. **Build the internal workspace packages required by Orbit Desktop:**
+   ```bash
+   pnpm --filter "UI-TARs-desktop^..." build
+   ```
+   > **Note:** Running the filtered build ensures all 13 internal dependencies (`@UI-TARs/sdk`, `@UI-TARs/shared`, `@UI-TARs/electron-ipc`, `@UI-TARs/operator-nut-js`, `@UI-TARs/operator-browser`, etc.) compile cleanly into `dist/` without getting blocked by unrelated standalone benchmark/MCP packages.
+
+---
+
+### 3. Optional Native Tooling Setup (Windows)
+
+#### A. Excel Specialist CLI (`excelcli.exe`)
+Because `tools/` binaries exceed GitHub's standard file size limits (`~181 MB`), `excelcli.exe` is excluded from Git. To enable the Excel Specialist (`ExcelMcpBridge`):
+
+1. Download **ExcelMcp CLI** (`excelcli.exe` / `ExcelMcp-CLI.zip` v2.4.1+) from [sbroenne/mcp-server-excel Releases](https://github.com/sbroenne/mcp-server-excel/releases).
+2. Place `excelcli.exe` at:
+   ```text
+   tools/excel-mcp/excelcli.exe
+   ```
+3. Verify it runs:
+   ```powershell
+   .\tools\excel-mcp\excelcli.exe --version
+   ```
+
+#### B. Native Win32 Input Daemon (`FastInputServer.exe`)
+`apps/ui-tars/resources/FastInputServer.exe` is already bundled in the repository. If you modify `scripts/FastInputServer.cs`, recompile it with:
+```powershell
+.\scripts\compile_fast_server.ps1
+```
+
+---
+
+## ⚙️ Environment & Model Configuration
+
+You can configure your Vision-Language Model (VLM) **either via a `.env` file** or **directly inside the Orbit Desktop Settings UI** (stored in `%APPDATA%\UI-TARs-desktop\orbit.setting.json`).
+
+### Option 1: Using a `.env` File (Recommended for Dev)
+
+Create a `.env` file in the repository root (`.env` is gitignored):
+
+```env
+# OpenAI Configuration
+OPENAI_API_KEY=your_openai_api_key_here
+OPENAI_BASE_URL=https://api.openai.com/v1
+OPENAI_MODEL_NAME=gpt-4o
+
+# --- OR Custom / OpenAI-Compatible VLM Provider (Ollama, vLLM, Hugging Face, VolcEngine) ---
+# VLM_PROVIDER=OpenAI
+# VLM_BASE_URL=http://localhost:11434/v1
+# VLM_API_KEY=ollama
+# VLM_MODEL_NAME=qwen2.5-vl
+
+# Optional: Fixed token for the local HTTP/SSE Bridge Server (defaults to random 32-byte hex)
+# ORBIT_BRIDGE_TOKEN=your_custom_bridge_token
+```
+
+> **Important:** For OpenAI, always set the base URL to `https://api.openai.com/v1` (not `https://platform.openai.com/v1`).
+
+### Option 2: In-App Settings UI
+
+1. Launch Orbit Beta.
+2. Open **Settings** from the sidebar.
+3. Configure **VLM Provider**, **VLM Base URL**, **VLM API Key**, and **VLM Model Name**.
+4. Click **Check Model Availability** to verify connectivity before running tasks.
+
+### Supported Model Providers
+- **OpenAI:** `gpt-4o`, `gpt-4o-mini`, `o1`, `o3`
+- **Hugging Face Endpoints:** `Hugging Face for UI-TARS-1.0` / `UI-TARS-1.5`
+- **VolcEngine Ark:** `Doubao-1.5-UI-TARS` / `Doubao-1.5-thinking-vision-pro`
+- **Local / Self-Hosted (OpenAI-Compatible):** Ollama, vLLM, LM Studio
+
+---
+
+## 🚀 Running & Building
+
+### Start in Development Mode
+Run from the repository root:
+```bash
+pnpm run dev:orbit
+```
+This starts:
+- **Vite Renderer Dev Server:** `http://localhost:5173` (hot reload)
+- **Electron Main & Preload Watch Build:** `apps/ui-tars/dist/`
+- **Localhost Bridge Server:** `http://127.0.0.1:5182` (auto-increments to `5183+` if busy)
+
+### Useful Workspace Scripts
+
+| Command | Description |
+| :--- | :--- |
+| `pnpm run dev:orbit` | Launch Orbit Beta in dev mode with hot reload |
+| `pnpm --filter UI-TARs-desktop start` | Preview the built production bundle via Electron |
+| `pnpm --filter UI-TARs-desktop build:dist` | Compile production `dist/` (main, preload, renderer) |
+| `pnpm --filter UI-TARs-desktop package` | Package unpacked Electron app into `apps/ui-tars/out/` |
+| `pnpm --filter UI-TARs-desktop make` | Build OS installers (Squirrel Windows / DMG macOS) |
+| `pnpm --filter UI-TARs-desktop test` | Run Vitest unit test suites |
+
+---
+
+## 🧩 Repository Structure
+
+```text
+ORBIT---APP/
+├── apps/
+│   └── ui-tars/                    # Orbit Beta Electron + React desktop app
+│       ├── resources/              # App icons, FastInputServer.exe, Win32InputServer.exe
+│       └── src/
+│           ├── main/               # Electron main, 4-tier router, IPC, bridges, specialists
+│           ├── preload/            # ContextBridge (window.electron, window.zustandBridge)
+│           └── renderer/           # React 19 UI, Zustand stores, IndexedDB persistence
+├── packages/
+│   ├── ui-tars/                    # @UI-TARs/sdk, action-parser, electron-ipc, operators, shared
+│   ├── agent-infra/                # @agent-infra/browser, browser-use, logger, mcp-*, search
+│   └── common/                     # @common/configs, @common/electron-build
+├── scripts/                        # Native C# server source, compile scripts, capture helpers
+├── package.json                    # Monorepo scripts & engines
+├── pnpm-workspace.yaml             # pnpm workspace packages
+└── turbo.json                      # Turborepo task pipeline
+```
+
+---
+
+## 🔧 Troubleshooting
+
+- **`Error: Port 5173 is already in use`:** Another Vite / Orbit instance is already running (`strictPort: true`). Close the other terminal or kill lingering `electron.exe` / `node.exe` dev processes before running `pnpm run dev:orbit`.
+- **`excelcli.exe not found`:** Ensure `excelcli.exe` is placed at `tools/excel-mcp/excelcli.exe` and Microsoft Excel Desktop is installed on Windows.
+- **403 / 404 from OpenAI endpoint:** Check that your Base URL is `https://api.openai.com/v1` and not `platform.openai.com`.
+- **Workspace `ERR_PNPM_ENOENT` on Windows:** Make sure you are running `pnpm@9.10.0` (matches `packageManager` in `package.json`). If interrupted mid-install, re-run `pnpm install --prefer-offline`.
+
+---
+
+## 📄 License
+
+This project is licensed under the **Apache 2.0 License**.
+
+<div align="center">
+  <b>Built by <a href="https://github.com/Aaryanshukla11">Aryan Kumar</a></b>
+</div>
