@@ -236,6 +236,6 @@ ORBIT---APP/
 
 This project is licensed under the **Apache 2.0 License**.
 
-<div align="center">
+<div>
   <b>Built by <a href="https://github.com/Aaryanshukla11">Aryan Kumar</a></b>
 </div>
